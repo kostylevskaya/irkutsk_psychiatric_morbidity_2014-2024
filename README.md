@@ -50,15 +50,56 @@
 - **Стационар и кадры:** занятость взрослой койки 340–360 дней в году при обороте 4–5 пациентов и длительности 80–100 дней: накопление хронических пациентов при сокращении числа госпитализаций (с 14 719 в 2014 г. до 9 926 в 2024 г.). Доля психозов в структуре выросла с 37,5% до 43,3%. Детская психиатрия работает в режиме "быстрой выписки" при критически низкой обеспеченности детскими койками (1–2 на 10 тыс. населения). Дефицит врачей-психиатров в 2019–2022 гг.: укомплектованность составляла 62–80% от необходимого, улучшение в 2023–2024 гг. связано в основном с сокращением штата.
 
 ## Скриншоты
+<details>
+<summary>Россия и Иркутская область</summary>
+  
+![Россия и Иркутская область](screenshots/01_russia_vs_irkutsk/01_default.png)
 
-![Россия и Иркутская область](screenshots/01_russia_vs_irkutsk.png)
-![Дети и взрослые](screenshots/02_children_adults.png)
-![Нозологические формы](screenshots/03_nosological_forms.png)
-![Диспансерное наблюдение и консультативная помощь](screenshots/04_dispensary_consultative.png)
-![Пол и город/село](screenshots/05_gender_urban_rural.png)
-![Стационар и госпитализация](screenshots/06_inpatient_hospitalization.png)
-![Обеспеченность врачами-психиатрами](screenshots/07_psychiatrist_staffing.png)
-![Краткая аналитическая записка](screenshots/08_key_findings.png)
+</details>
+<details>
+<summary>Дети и взрослые</summary>
+  
+![Дети и взрослые](screenshots/02_children_adults/02_default.png)
+
+</details>
+<details>
+<summary>Нозологические формы</summary>
+  
+![Нозологические формы](screenshots/03_nosological_forms/03_default.png)
+
+</details>
+<details>
+<summary>Диспансерное наблюдение и консультативная помощь</summary>
+  
+![Диспансерное наблюдение и консультативная помощь](screenshots/04_dispensary_consultative/04_default.png)
+
+</details>
+<details>
+<summary>Пол и город/село</summary>
+  
+![Пол и город/село](screenshots/05_gender_urban_rural/05_default.png)
+
+</details>
+<details>
+<summary>Стационар и госпитализация/село</summary>
+  
+![Стационар и госпитализация](screenshots/06_inpatient_hospitalization/06_default.png)
+
+</details>
+<details>
+<summary>Обеспеченность врачами-психиатрами/село</summary>
+  
+![Обеспеченность врачами-психиатрами](screenshots/07_psychiatrist_staffing/07_default.png)
+
+</details>
+<details>
+<summary>Краткая аналитическая записка/село</summary>
+  
+![Краткая аналитическая записка](screenshots/08_key_findings/08_default.png)
+
+</details>
+
+*скриншоты с другим выбором фильтров доступны в папке `screenshots`
 
 ## Ссылки
 
